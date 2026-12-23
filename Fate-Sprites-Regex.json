@@ -1,0 +1,19 @@
+[
+  {
+    "id": "b6497d21-5f7b-4ad3-8b05-e7c7f8298bd4",
+    "scriptName": "Fate Sprites - Render WebP",
+    "findRegex": "/\\[sprite:([a-z0-9_]+\\/[a-z0-9_]+)\\]/gi",
+    "replaceString": "![](https://raw.githubusercontent.com/ddung9289-lab/Fate-Sprites/main/sprites/$1.webp)",
+    "trimStrings": [],
+    "placement": [
+      2
+    ],
+    "disabled": false,
+    "markdownOnly": true,
+    "promptOnly": false,
+    "runOnEdit": true,
+    "substituteRegex": 0,
+    "minDepth": null,
+    "maxDepth": null
+  }
+]
